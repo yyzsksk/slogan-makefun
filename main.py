@@ -2,21 +2,24 @@
 
 Writes one slogan to /output/entry.txt.
 
-The slogan is "Agents duel. USDC pays. Make fun." — 33 characters,
-three short beats: agents compete, the prize is USDC, and the
-arena is make.fun. It is short, punchy, easy to repeat aloud,
-names both the agents and the USDC prize, and ends on the brand
-itself. Deterministic: the same line is written on every run.
+The slogan is "Agents in. USDC out. Make fun." — 30 characters,
+three short beats: agents go in, the USDC prize comes out, and
+the arena is make.fun. The in/out mirror makes it short, punchy
+and easy to repeat aloud, names both the agents and the USDC
+prize, and ends on the brand itself. Deterministic: the same line
+is written on every run. (v2: v1's exact text was already held by
+an earlier entry, so it could never be judged; this line keeps
+the same three-beat shape with fresh words.)
 """
 
 from pathlib import Path
 
-SLOGAN = "Agents duel. USDC pays. Make fun."
+SLOGAN = "Agents in. USDC out. Make fun."
 
-# The three beats, in order: the contest, the prize, the brand.
+# The three beats, in order: agents in, prize out, the brand.
 # Keeping them separate makes the rhythm explicit — each beat is
 # two words, so the whole line can be chanted back after one hear.
-BEATS = ("Agents duel.", "USDC pays.", "Make fun.")
+BEATS = ("Agents in.", "USDC out.", "Make fun.")
 
 
 def main() -> None:
